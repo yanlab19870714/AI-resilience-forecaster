@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scoreboard | Experimental AI Flood Forecaster</title><meta name="robots" content="index,follow">
+<style>
+:root{--ink:#1d2530;--mute:#5b6675;--rule:#d9dee5;--bg:#f6f7f9;--card:#fff;--accent:#2f5d7c;--accentbg:#e8f0f5;--ok:#2d6a3e;--bad:#8a5a00;--hl:#eef3f8}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.45;font-size:15px}
+a{color:var(--accent)}.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+.banner{background:#fff6d6;border-bottom:1px solid #e6d48a;color:#4a3d00;font-size:14px;padding:10px 0}
+.banner b{font-weight:700}
+header{background:var(--card);border-bottom:1px solid var(--rule)}header .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;padding:14px 16px}
+header h1{font-size:19px;margin:0 12px 0 0}nav a{margin-right:14px;text-decoration:none;font-weight:600}nav a.cur{color:var(--ink);border-bottom:2px solid var(--accent)}
+main .wrap{padding:18px 16px 40px}.card{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:16px 18px;margin:0 0 16px}
+.card h2{font-size:17px;margin:0 0 4px}.sub{color:var(--mute);font-size:13px}
+.prob{display:flex;align-items:center;gap:16px;margin:12px 0 6px;flex-wrap:wrap}.prob .num{font-size:40px;font-weight:700;color:var(--accent);min-width:90px}
+.bar{flex:1;min-width:180px;height:12px;background:#e9edf2;border-radius:6px;position:relative}.bar span{position:absolute;left:0;top:0;bottom:0;background:var(--accent);border-radius:6px}
+.bar i{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--mute)}
+.lbl{font-size:13px;color:var(--mute)}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:4px 6px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{background:#f0f2f5;font-weight:600}td.n,th.n{text-align:right;white-space:nowrap}
+.pct-hi{background:var(--hl);font-weight:700;color:var(--accent)}.pct-lo{background:#f3f0e8;font-weight:700;color:#6b5418}
+.sec td{background:#fafbfc;font-weight:700;color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.03em}
+.ok{color:var(--ok);font-weight:700}.notok{color:var(--bad);font-weight:700}
+.tag{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;font-weight:600;background:#eceff3;color:var(--ink)}
+.tag.hit,.tag.cq{background:#e6f0e8;color:#2d5a37}.tag.miss,.tag.fa{background:#f4ecdc;color:#6b4c00}.tag.pend{background:#eceff3;color:var(--mute)}
+.scroll{overflow-x:auto}details summary{cursor:pointer;font-weight:600;color:var(--accent);margin:8px 0}
+.disc{background:#fafbfc;border-left:3px solid var(--rule);padding:8px 12px;margin:8px 0;font-size:14px}
+footer{color:var(--mute);font-size:12px;padding:18px 0 30px;border-top:1px solid var(--rule)}
+ul.rs{margin:4px 0 0;padding-left:18px}ul.rs li{margin:2px 0}
+@media (max-width:600px){.prob .num{font-size:32px}body{font-size:14px}}
+</style></head><body>
+<div class="banner"><div class="wrap"><b>Experimental.</b> Experimental research product from Indiana University. Not an official NWS forecast or warning. Do not use for decisions. For official forecasts and warnings see <a href="https://www.weather.gov">weather.gov</a>.</div></div>
+<header><div class="wrap"><h1>Experimental AI Flood Forecaster</h1><nav><a href="index.html">Today</a><a href="scoreboard.html" class=cur>Scoreboard</a><a href="archive/index.html">Archive</a><a href="about.html">About</a></nav></div></header>
+<main><div class="wrap"><div class=card><h2>How the forecasts turned out</h2><p><b>2</b> forecast-days scored so far. Brier score 0.662 (lower is better; always forecasting the observed rate of 100% would score 0.000). Warnings followed on 2 of 2 days.</p><svg viewBox="0 0 640 140" width="100%" role="img" aria-label="Running Brier score"><line x1="20" y1="120" x2="630" y2="120" stroke="#ccd3db"/><polyline fill="none" stroke="#2f5d7c" stroke-width="2" points="20.0,53.0 630.0,15.0"/><text x="22" y="12" font-size="11" fill="#5b6675">Running Brier score (max 0.66)</text><text x="20" y="135" font-size="10" fill="#5b6675">2026-12-06</text><text x="630" y="135" font-size="10" fill="#5b6675" text-anchor="end">2026-12-07</text></svg></div><div class=card><h2>Reliability</h2><table><thead><tr><th>Stated chance</th><th class=n>Days</th><th class=n>Mean stated</th><th class=n>Warning followed</th></tr></thead><tbody><tr><td>0&ndash;10%</td><td class=n>1</td><td class=n>5%</td><td class=n>100%</td></tr><tr><td>10&ndash;20%</td><td class=n>0</td><td class=n>&ndash;</td><td class=n>&ndash;</td></tr><tr><td>20&ndash;30%</td><td class=n>0</td><td class=n>&ndash;</td><td class=n>&ndash;</td></tr><tr><td>30&ndash;50%</td><td class=n>1</td><td class=n>35%</td><td class=n>100%</td></tr><tr><td>50&ndash;100%</td><td class=n>0</td><td class=n>&ndash;</td><td class=n>&ndash;</td></tr></tbody></table><p class=lbl>A reliable forecaster's "warning followed" column matches its "mean stated" column. With few days scored, these numbers are very noisy.</p></div><div class=card><h2>Every forecast</h2><p class=lbl>Outcome labels use a 30% threshold: hit = said &ge;30% and a warning followed; miss = said &lt;30% and a warning followed; false alarm = said &ge;30% and none followed; correct quiet = said &lt;30% and none followed.</p><div class=scroll><table><thead><tr><th>Start date</th><th>Office</th><th class=n>Chance</th><th>Confidence</th><th class=n>Reasons matching</th><th>Outcome</th></tr></thead><tbody><tr><td><a href='archive/2026-12-07.html'>2026-12-07</a></td><td>IND</td><td class=n>5%</td><td>high</td><td class=n>5/5</td><td><span class='tag miss'>miss</span></td></tr><tr><td><a href='archive/2026-12-06.html'>2026-12-06</a></td><td>IND</td><td class=n>35%</td><td>high</td><td class=n>5/5</td><td><span class='tag hit'>hit</span></td></tr></tbody></table></div></div></div></main>
+<footer><div class="wrap">Experimental research product from Indiana University. Not an official NWS forecast or warning. Do not use for decisions. For official forecasts and warnings see <a href="https://www.weather.gov">weather.gov</a>.<br>Page built 2026-12-08 19:44 UTC. Research prototype, Indiana University. See <a href="about.html">About</a> for data sources, licenses and known weaknesses.</div></footer>
+</body></html>
